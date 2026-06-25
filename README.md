@@ -15,3 +15,8 @@
 <img width="1366" height="563" alt="2026-06-25 (15)" src="https://github.com/user-attachments/assets/5fa2a4fa-7ffa-4225-969d-cd0249242ea4" />
 конкурс CapEdu [ссылка 1](https://improve-early-teapot.tilda.ws/page150351413.html#) 
 [ссылка 2](https://www.figma.com/design/qz4Fpj6P9E22OByoZ3q18x/Zere-Murat-s-team-library?node-id=3338-31&t=Qij2eG0ZyrvNOHmC-1)
+<img width="819" height="1600" alt="6bbe6041-fd0c-4974-a498-bfa7318b0448" src="https://github.com/user-attachments/assets/5054a2dd-4e3f-4110-b200-94ff9a5c9fad" />
+<img width="732" height="1600" alt="3f9654d9-0383-4266-96ab-3da2853bc153" src="https://github.com/user-attachments/assets/8cf4e147-ded8-41c7-874b-76af7c38186e" />
+<img width="822" height="1600" alt="8c5bb549-aef1-4ae7-bfac-53a761e93c03" src="https://github.com/user-attachments/assets/fef5d10b-ab80-475f-8177-2b8b6ef224d9" />
+<img width="738" height="1600" alt="4c2ab7b9-c335-4a0b-99e9-4042c0c6bfb3" src="https://github.com/user-attachments/assets/64414b10-4d0f-4723-951b-298dd7d3c92a" />
+<img width="760" height="1600" alt="47f2d0d3-6f99-4f63-9b46-c9d308d9b5ac" src="https://github.com/user-attachments/assets/e1c0150d-d419-4c3d-8041-77face1b6d59" />
